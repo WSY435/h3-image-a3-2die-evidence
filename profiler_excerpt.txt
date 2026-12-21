@@ -1,0 +1,15 @@
+# vLLM-Omni diffusion pipeline profiler on Atlas 800T A3 (1 card, 2 x 64 GiB dies)
+# flags: --enable-diffusion-pipeline-profiler
+# request: T2I 4096x4096, num_inference_steps=6, guidance_scale=1, seed 20269031, generator_device=cpu
+# runtime: vLLM 0.33.0, vLLM-Omni 0.1.dev1+geb8b991ff.npu, CANN 9.2.1, torch 2.10.0+cpu / torch_npu 2.10.0.post7
+# image: MiniMax-H3-Image BF16 (127 GB)
+(DiffusionWorker_SP0) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline._encode_references took 0.000169s
+(DiffusionWorker_SP1) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline._encode_references took 0.000331s
+(DiffusionWorker_SP0) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline._encode_text took 0.167794s
+(DiffusionWorker_SP1) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline._encode_text took 0.121566s
+(DiffusionWorker_SP0) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline._denoise took 18.549949s
+(DiffusionWorker_SP1) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline._denoise took 18.549783s
+(DiffusionWorker_SP0) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline.vae.decode_latent took 5.997794s
+(DiffusionWorker_SP1) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline.vae.decode_latent took 6.127912s
+(DiffusionWorker_SP0) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline.forward took 24.806199s
+(DiffusionWorker_SP1) [DiffusionPipelineProfiler] MiniMaxH3ImagePipeline.forward took 24.923293s
