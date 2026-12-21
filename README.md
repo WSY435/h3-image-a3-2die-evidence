@@ -42,5 +42,6 @@ Requests: `POST /v1/images/generations`, `size=4096x4096`,
 
 ## Note on the original PNGs
 
-The two 4096² PNG files are ~50 MB each. They are uploaded as release assets
-on this repository (see the Releases tab) and linked in the PR discussion.
+The two 4096² PNG files are ~50 MB each. They are release assets:
+- https://github.com/WSY435/h3-image-a3-2die-evidence/releases/download/evidence-v1/zh4k-001-r0.png
+- https://github.com/WSY435/h3-image-a3-2die-evidence/releases/download/evidence-v1/zh4k-002-r0.png
