@@ -1,0 +1,33 @@
+{
+  "model": "MiniMax-H3-Image",
+  "endpoint": "/v1/images/generations",
+  "size": "4096x4096",
+  "num_inference_steps": 6,
+  "requests": 2,
+  "all_spec_ok": true,
+  "mean_s": 24.779,
+  "p50_s": 24.779,
+  "min_s": 24.667,
+  "max_s": 24.892,
+  "note": "Local self-check, not the official simplified AI Perf script.",
+  "records": [
+    {
+      "case": "zh4k-001",
+      "elapsed_s": 24.892,
+      "width": 4096,
+      "height": 4096,
+      "bytes": 50339724,
+      "ok_spec": true,
+      "out": "/workspace/selfcheck_a3/zh4k-001-r0.png"
+    },
+    {
+      "case": "zh4k-002",
+      "elapsed_s": 24.667,
+      "width": 4096,
+      "height": 4096,
+      "bytes": 50339724,
+      "ok_spec": true,
+      "out": "/workspace/selfcheck_a3/zh4k-002-r0.png"
+    }
+  ]
+}
