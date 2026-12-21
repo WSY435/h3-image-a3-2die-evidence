@@ -1,0 +1,3 @@
+# 4096x4096 PNG outputs from the benchmark.output run above (50,339,724 bytes each)
+0189157e4b74be6e067558130db82bb2  zh4k-001-r0.png
+1a594cead2f18090de88ed860ee60018  zh4k-002-r0.png
